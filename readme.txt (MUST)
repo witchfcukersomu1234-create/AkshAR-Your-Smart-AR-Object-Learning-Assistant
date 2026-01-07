@@ -1,0 +1,101 @@
+# AkshAR — Your Real-Time AR Assistant
+
+AkshAR is an Augmented Reality–based intelligent assistant that overlays interactive, meaningful information onto real-world objects in real time.  
+Our goal is to make complex systems, diagrams, and environments easier to understand through an immersive visual learning experience.
+
+Built for: TechSprint Hackathon 2025  
+Team Name: ______  
+Members: ______  
+
+---
+
+## 📌 Current Strategy & Development Roadmap
+
+We are building AkshAR in carefully planned stages to ensure stability, scalability, and a meaningful user experience.
+
+### ✅ Phase 1 — Concept, Research & Architecture (Completed)
+- Defined the core problem & target users  
+- Designed AR interaction workflow  
+- Finalized technology stack (Unity + AR Foundation + ARCore + ML APIs)
+- Mapped system architecture & feature flow
+- Prepared prototype feature plan
+
+### ✅ Phase 2 — Experimental Prototyping (In Progress)
+- Environment setup completed  
+- AR plane detection implemented  
+- Runtime object spawning configured  
+- Initial testing performed on real devices  
+- Debugging & performance refinement ongoing  
+
+This ensures the AR foundation is stable before adding advanced intelligence features.
+
+### 🔄 Phase 3 — Smart Assistance Layer (Upcoming)
+- Real-time object understanding
+- Context-aware overlay content
+- Interactive learning assistance
+- Dynamic UI & visual guidance
+- Modular model integration
+
+### 🚀 Phase 4 — Final Polishing & Deployment
+- UX refinement
+- On-device optimization
+- Stability tests
+- Demo build packaging
+- Final deployment
+
+---
+
+## 📊 Why We Structured It This Way
+
+We believe in:
+✔ building a **solid AR core first**  
+✔ ensuring **smooth user experience**  
+✔ then layering **intelligence & innovation on top**
+
+This avoids rushed, unstable development and results in a cleaner, more impactful final product.
+
+---
+
+## 🧪 Current Status (Live Update)
+
+AkshAR is under **active prototyping & refinement**.
+
+We are currently:
+- Testing stable AR placement
+- Enhancing surface detection reliability
+- Designing clean visual overlays
+- Preparing demo workflows
+
+The final build will demonstrate interactive real-world guidance powered by AR.
+
+---
+
+## 🙌 A Note to Reviewers & Judges
+
+We are fully committed to delivering a **high-quality, meaningful** AR solution — not just a rushed demo.  
+Our build is progressing rapidly, and we are finalizing system stability before publishing the complete project code.
+
+📦 **Full source code, assets & documentation will be pushed soon after prototype stabilization.**
+
+We truly appreciate your patience and would love for you to check back shortly as AkshAR evolves into a powerful real-time AR assistant.
+
+---
+
+## 🛠 Tech Stack
+
+- Unity + AR Foundation
+- Google ARCore
+- C#
+- ML/AI APIs (planned)
+- Cloud backend (optional)
+
+---
+
+## 💡 Vision
+
+To transform learning and exploration by bridging the real and digital worlds — making knowledge visible, intuitive, and interactive.
+
+---
+
+## 📬 Contact / Collaboration
+We’re happy to connect & discuss the project further anytime 🙂
